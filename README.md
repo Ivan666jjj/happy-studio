@@ -5,7 +5,10 @@
 
 - **在线页面 / 下载**：https://ivan666jjj.github.io/happy-studio/
 - **源码**：`source/`（MIT）
-- **安装包（v0.2.2，arm64，约 24 MB）**：https://ivan666jjj.github.io/happy-studio/downloads/HappyStudio-0.2.2-macOS-arm64.dmg
+- **GitHub Releases（macOS + Windows）**：https://github.com/Ivan666jjj/happy-studio/releases/tag/v0.2.2
+- **安装包（v0.2.2，macOS arm64，约 24 MB）**：https://ivan666jjj.github.io/happy-studio/downloads/HappyStudio-0.2.2-macOS-arm64.dmg
+- **安装包（v0.2.2，Windows x64，约 132 MB）**：https://github.com/Ivan666jjj/happy-studio/releases/download/v0.2.2/HappyStudio-Setup-0.2.2-Windows-x64.exe
+- **Cloudflare 加速站（Windows 分块下载）**：https://xiaohuan-song-studio.pages.dev/#happy-studio
 - **主站（小焕的写歌台）**：https://xiaohuan-song-studio.pages.dev/
 
 ## 功能
@@ -36,8 +39,8 @@ bash scripts/build-app.sh
 2. 首次打开若提示未验证开发者：在「应用程序」右键 App →「打开」→ 再点「打开」；或到「系统设置 → 隐私与安全性」点「仍要打开」。
 3. 打开 App 左下角「设置」，填入自己的阿里云百炼 API Key（需先在百炼控制台开通 Qwen、HappyShrimp 2.0、Qwen-Image、HappyWan）。
 
-运行要求：macOS 13 Ventura 或更新 · Apple Silicon（M 系列）。  
-版本 0.2.2（build 4）为 ad-hoc 签名，未做 Apple Developer 公证。
+运行要求：macOS 13 Ventura+ / Apple Silicon，或 Windows 10/11 x64。  
+版本 0.2.2 的 macOS 包为 ad-hoc 签名（build 4），未做 Apple Developer 公证；Windows 包未签名，首次运行可能有 SmartScreen 提示。
 
 ## 免责声明
 
