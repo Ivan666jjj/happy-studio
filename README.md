@@ -4,6 +4,7 @@
 基于阿里云百炼 **Qwen 文本 + HappyShrimp 2.0 + Qwen-Image + HappyWan** 的 macOS 原生 AI 音乐影像工作室。
 
 - **在线页面 / 下载**：https://ivan666jjj.github.io/happy-studio/
+- **源码**：`source/`（MIT）
 - **安装包（v0.2.2，arm64，约 24 MB）**：https://ivan666jjj.github.io/happy-studio/downloads/HappyStudio-0.2.2-macOS-arm64.dmg
 - **主站（小焕的写歌台）**：https://xiaohuan-song-studio.pages.dev/
 
@@ -16,6 +17,18 @@
 - **HappyWan 五种模式**：首帧、首尾帧、全模态参考、视频编辑（人编辑）、视频延长；支持尾帧接力与 ≤45 秒整片直出。
 - **本地保存**：项目 JSON 与图片 / 音频 / 视频保存在本机；API Key 存 macOS 钥匙串，不内置 Key。
 - **Qwen 风格界面**：深浅色主题、Qwen 蓝星标与黑色胶囊按钮。
+
+## 源码
+
+Swift 源码已放在 [`source/`](source/) 目录，构建方法见 [`source/README.md`](source/README.md)。  
+许可证：MIT。
+
+```bash
+cd source
+swift build
+swift test
+bash scripts/build-app.sh
+```
 
 ## 安装
 
