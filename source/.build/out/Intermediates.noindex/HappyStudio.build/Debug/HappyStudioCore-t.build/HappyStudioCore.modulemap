@@ -1,4 +1,0 @@
-module HappyStudioCore {
-header "HappyStudioCore-Swift.h"
-export *
-}

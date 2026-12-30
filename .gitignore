@@ -1,1 +1,7 @@
 .DS_Store
+.build/
+source/.build/
+build/
+smoke-output/
+vendor/
+*.xcuserstate
