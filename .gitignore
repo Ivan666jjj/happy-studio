@@ -5,3 +5,5 @@ build/
 smoke-output/
 vendor/
 *.xcuserstate
+
+__pycache__/

@@ -3,7 +3,9 @@
 **从写一首歌，到拍一部小电影。**  
 基于阿里云百炼 **Qwen 文本 + HappyShrimp 2.0 + Qwen-Image + HappyWan** 的 macOS 原生 AI 音乐影像工作室。
 
-- **在线页面 / 下载**：https://ivan666jjj.github.io/happy-studio/
+- **在线页面 / 下载（Cloudflare，推荐）**：https://happy-studio.pages.dev/
+- **在线页面（GitHub Pages 回退）**：https://ivan666jjj.github.io/happy-studio/
+- **40 秒宣传片《去海边》**：https://happy-studio.pages.dev/#promo （由 Qwen 剧本 + HappyShrimp 2.0 主题曲 + Qwen-Image 定妆/场景 + HappyWan 镜头生成）
 - **源码**：`source/`（MIT）
 - **GitHub Releases（macOS + Windows）**：https://github.com/Ivan666jjj/happy-studio/releases/tag/v0.2.2
 - **安装包（v0.2.2，macOS arm64，约 24 MB）**：https://ivan666jjj.github.io/happy-studio/downloads/HappyStudio-0.2.2-macOS-arm64.dmg
